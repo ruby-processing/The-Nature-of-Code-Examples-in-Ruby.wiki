@@ -1,0 +1,18 @@
+### In ruby everything is an object including numeric values
+Processing provides degrees(val) and radians(val) as convenience methods, in ruby-processing [Numeric][] has been extended to provide:-
+* val.degrees (eg PI.degrees)
+* val.radians (eg 80.radians)
+
+### The [Range][] class has been similary extended to provide the clip method
+Usage `val = (0...width).clip val` where val is the value you want to constrain, this function is used to implement the processing `val = constrian(lower, upper, val)` functionality (since ruby-processing-2.6.3), although it may be convenient to use clip instead in ruby-processing.
+
+### Library loading
+
+* `load_library :vecmath`
+* `load_libraries :fastmath, :vecmath`
+
+The `load_library` and `load_libraries` are synonyms, it just looks nicer to use the appropriate form. They allow for the easy loading both `java` and `ruby` libraries. Libraries can be in adjacent library folder, in core ruby-processings library folder or the [`sketchbook/libraries` folder][] (or similar for Mac). You should prefer to use symbol as abovw but string `'vecmath'` is supported.
+
+[Numeric]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/helpers/numeric.rb
+[Range]:https://github.com/jashkenas/ruby-processing/blob/master/lib/ruby-processing/helpers/range.rb
+[`sketchbook/libraries` folder]:https://github.com/jashkenas/ruby-processing/wiki/Using-Other-Processing-Libraries
