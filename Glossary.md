@@ -7,7 +7,7 @@ the vanilla processing versions are no longer available since ruby-processing-2.
 
 ### The [Range][] class has been similary extended to provide the clip method
 Usage `val = (0...width).clip val` where val is the value you want to constrain, this function is used to implement the processing `val = constrian(lower, upper, val)` functionality (since ruby-processing-2.6.3), although it may be convenient to use clip instead _in ruby-processing_.
-* `map1d(val, range_in, range_out)` works like processings `map(val, start_in, end_in, start_out, end_out)` just uses range instead of idscrete values.
+* `map1d(val, range_in, range_out)` works like processings `map(val, start_in, end_in, start_out, end_out)` just uses range instead of discrete values. The processing version is also available, and should not get confused with ruby `map` function.
 
 ### Library loading
 
