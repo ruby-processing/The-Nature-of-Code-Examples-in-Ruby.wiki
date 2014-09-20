@@ -9,6 +9,8 @@ the vanilla processing versions are no longer available since ruby-processing-2.
 Usage `val = (0...width).clip val` where val is the value you want to constrain, this function is used to implement the processing `val = constrian(lower, upper, val)` functionality (since ruby-processing-2.6.3). Often it may be more convenient to use clip instead _in ruby-processing_.
 * `map1d(val, range_in, range_out)` works like processings `map(val, start_in, end_in, start_out, end_out)` it just uses ranges instead of discrete values. The processing version is still available, and should not get confused with ruby `map` function.
 
+NB: ruby Range is not just for numbers see this [example][].
+
 ### Library loading
 
 * `load_library :vecmath`
@@ -21,3 +23,4 @@ The `load_library` and `load_libraries` are synonyms, it just looks nicer to use
 [`sketchbook/libraries` folder]:https://github.com/jashkenas/ruby-processing/wiki/Using-Other-Processing-Libraries
 [library folder]:https://github.com/jashkenas/ruby-processing/wiki/Control-Panel
 [adjacent library folder]:https://github.com/jashkenas/ruby-processing/tree/master/samples/processing_app/topics/simulate/library
+[example]:https://github.com/jashkenas/ruby-processing/blob/master/samples/processing_app/basics/typography/letters.rb
