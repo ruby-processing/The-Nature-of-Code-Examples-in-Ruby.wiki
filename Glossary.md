@@ -23,4 +23,4 @@ The `load_library` and `load_libraries` are synonyms, it just looks nicer to use
 [`sketchbook/libraries` folder]:https://github.com/jashkenas/ruby-processing/wiki/Using-Other-Processing-Libraries
 [library folder]:https://github.com/jashkenas/ruby-processing/wiki/Control-Panel
 [adjacent library folder]:https://github.com/jashkenas/ruby-processing/tree/master/samples/processing_app/topics/simulate/library
-[example]:https://github.com/jashkenas/ruby-processing/blob/master/samples/processing_app/basics/typography/letters.rb
+[example]:https://github.com/ruby-processing/Example-Sketches/blob/master/samples/processing_app/basics/data/characters_strings.rb
